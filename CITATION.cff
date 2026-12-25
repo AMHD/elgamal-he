@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using these metadata."
+title: "elgamal-he: additively homomorphic ElGamal encryption over elliptic curves"
+abstract: >-
+  A Python implementation of additively homomorphic ElGamal encryption over
+  elliptic curves for signed bounded integers and fixed-point values. It
+  supports secp256r1, secp384r1 and secp521r1 (short Weierstrass) and Ed25519
+  and Ed448 (Edwards), and recovers plaintexts either from a packed,
+  verified lookup table or with baby-step giant-step using the negation map.
+type: software
+authors:
+  - family-names: "Hussain"
+    given-names: "Ahmed"
+version: "0.1.0"
+license: MIT
+repository-code: "https://github.com/AMHD/elgamal-he"
+url: "https://github.com/AMHD/elgamal-he"
+keywords:
+  - homomorphic-encryption
+  - elgamal
+  - elliptic-curve-cryptography
+  - ed25519
+  - ed448
+  - privacy-preserving
+  - cryptography

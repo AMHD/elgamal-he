@@ -1,0 +1,63 @@
+{
+ "campaign_end": "2026-12-24T19:57:04+0100",
+ "campaign_start": "2026-12-24T18:51:21+0100",
+ "cpu_count": 4,
+ "cpu_governors": [
+  "ondemand"
+ ],
+ "cpu_max_khz": "1800000",
+ "errors_file_present": false,
+ "job_seconds_total": 3344.0,
+ "job_start_temp_c": [
+  43.82,
+  54.04
+ ],
+ "jobs": 584,
+ "jobs_by_campaign": {
+  "cache": 62,
+  "curves_fast": 70,
+  "curves_pure": 70,
+  "primitives_fast": 70,
+  "primitives_pure": 70,
+  "scaling": 152,
+  "signed_bsgs": 30,
+  "tables": 60
+ },
+ "jobs_failed": 0,
+ "kernel": "6.12.115+rpt-rpi-v8",
+ "machine": "aarch64",
+ "memory_total": "8008424 kB",
+ "model": "Raspberry Pi 4 Model B Rev 1.4",
+ "monitor": {
+  "freq_khz_seen": [
+   600000,
+   1100000,
+   1800000
+  ],
+  "samples": 132,
+  "temp_c_max": 55.5,
+  "temp_c_min": 43.82,
+  "throttled_flags": [
+   "0x0"
+  ]
+ },
+ "os": "Debian GNU/Linux 12 (bookworm)",
+ "packages_fast": {
+  "ecdsa": "0.19.2",
+  "gmpy2": "2.3.2",
+  "tinyec": "0.4.0"
+ },
+ "packages_pure": {
+  "ecdsa": "0.19.2",
+  "gmpy2": null,
+  "tinyec": "0.4.0"
+ },
+ "python": "3.11.2",
+ "revision": "d03114",
+ "source_identity": [
+  "6e8ae385a4708cdc7132beb5b88d79edf2dc4df7081a622c00362d1b6b82a947"
+ ],
+ "throttled_flags_at_job_start": [
+  "0x0"
+ ]
+}

@@ -1,0 +1,11 @@
+\multicolumn{5}{@{}l}{$N=10^{6}$} \\
+\quad Two passes over $[0,N]$ & 1{,}001 & 1{,}061 & 1{,}997 & 39.4 \\
+\quad Translation to $[0,2N]$ & 1{,}415 & 707 & 1{,}412 & 26.0 \\
+\quad Symmetric windows & 1{,}001 & 561 & 997 & 17.8 \\
+\quad Symmetric windows, batched & 1{,}001 & -- & -- & 4.06 \\
+\addlinespace
+\multicolumn{5}{@{}l}{$N=10^{8}$} \\
+\quad Two passes over $[0,N]$ & 10{,}001 & 10{,}170 & 19{,}698 & 369 \\
+\quad Translation to $[0,2N]$ & 14{,}143 & 7{,}071 & 13{,}928 & 257 \\
+\quad Symmetric windows & 10{,}001 & 5{,}169 & 9{,}699 & 159 \\
+\quad Symmetric windows, batched & 10{,}001 & -- & -- & 35.7 \\
