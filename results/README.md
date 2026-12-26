@@ -9,6 +9,7 @@ Elliptic-Curve ElGamal with Efficient Plaintext Recovery*.
 | `summary/summary.csv` | one row per measured quantity: median, minimum and maximum across fresh processes |
 | `summary/magnitude.csv` | the individual baby-step giant-step decryptions plotted against the plaintext magnitude |
 | `summary/environment.json` | platform, versions, job counts and thermal record of the campaign |
+| `summary/paper_values.tex`, `summary/tables/` | every number and table body of the paper |
 | `summary/figures/` | the figures of the evaluation, and `pi_setup_memory.pdf` (setup time and memory against the bound), which the paper does not include |
 | `summary/performance.md` | the performance section of the top-level README |
 
